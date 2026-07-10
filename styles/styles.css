@@ -165,10 +165,11 @@
 .yellow , .text{
     font-family: 'Montserrat', sans-serif; 
     font-weight: 600 !important; 
-    font-size: 28px;
+    font-size: 25px;
 }
 
 .text{
+    font-size: 25px !important;
     padding-bottom: 5px;
     width: 90% !important;
     border-bottom: 2px solid #b2842f;
@@ -204,48 +205,37 @@
     font-weight: 600; 
     text-align: center ;
 }
-/* 
-.launch-wrapper{
-    display:flex;
-    justify-content: center;
-    gap:25px;
-    margin-top:40px;
-    flex-wrap:wrap;
-}
 
-.launch-card{
-    width: 270px;
-    flex: 0 0 auto;
-    text-align:center;
-}
-
-.image-box{
-    background:#f8f4ef;
-    border-radius:12px;
-    height:180px;
-
-    display:flex;
-    justify-content:center;
-    align-items:center;
+.design-card-footer{
+    background-color: #b78055;
+    padding: 15px 0px;
+    border-radius: 4px ;
+    color: white;
     transition: 0.3s;
 }
 
-.image-box img{
-    max-width:70%;
-    max-height:180px;
-    object-fit:contain;
+.design-card-footer:hover{
+    color: black;
+    cursor: pointer;
 }
 
-.launch-card h4{
-    margin-top:25px;
-    font-weight:700;
+.design-name{
+    font-size: 18px !important;
+    font-family: 'Montserrat', sans-serif; 
+    font-weight: 700;
 }
 
+.design-card{
+    border-radius: 6px !important;
+    overflow: hidden; 
+    transition: 0.5s;
+}
 
-.image-box:hover{
-    transform: translateY(-2%);
-    box-shadow:
-            0 4px 8px rgba(0,0,0,0.05),
-            8px 10px 18px rgba(110, 120, 170, 0.22);
-} */
+.design-card img{
+    width: 100%;
+    display: block;
+}
 
+.design-card:hover{
+    transform: scale(1.1);
+}
