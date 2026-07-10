@@ -239,3 +239,29 @@
 .design-card:hover{
     transform: scale(1.1);
 }
+.product-card{
+    height: 350px ;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    border: 1px solid whitesmoke;
+}
+
+.product-bg{
+    background: #fafafa !important;
+}
+
+.product-img{
+    width: 100%;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.product-img img{
+    max-width: 200px;
+    max-height: 180px;
+    object-fit: contain;
+}
