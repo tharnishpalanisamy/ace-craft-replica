@@ -1,0 +1,23 @@
+.bg{
+    background: #252525 !important;
+}
+
+.head-icon{
+    color: rgb(205, 202, 202);
+    font-weight: 100;
+}
+
+.header2{
+    background-image: linear-gradient(#b78055, #c89c74);
+    padding: 1px 0px 0px 0px;
+}
+.header2-contents{
+    padding: 2px 0px;
+}
+.header2-links{
+    text-decoration: none; 
+    color: #000; 
+    font-weight: 650;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px !important;
+}
